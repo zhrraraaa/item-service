@@ -14,7 +14,7 @@ exports.createItem = async (req, res) => {
 
 try {
     //komunikasi ke category-service
-    await axios.get(`http://localhost:3001/api/categories/${category_id}`);
+    await axios.get(`https://category-service-production.up.railway.app/api/categories/${category_id}`);  
   } catch (error) {
     return res.status(400).json({
       message: 'Kategori tidak valid / tidak ditemukan'
